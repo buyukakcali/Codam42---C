@@ -6,20 +6,16 @@
 /*   By: mbuyukak <mbuyukak@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/21 19:07:40 by mbuyukak          #+#    #+#             */
-/*   Updated: 2026/11/21 19:08:09 by mbuyukak         ###   ########.fr       */
+/*   Updated: 2026/12/30 20:10:53 by mbuyukak         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <unistd.h>
-
-int	ft_strlen(const char *str)
+unsigned int	ft_strlen(const char *str)
 {
-	int	i;
+	unsigned int	i;
 
 	i = 0;
 	while (str[i])
-	{
 		i++;
-	}
 	return (i);
 }

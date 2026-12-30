@@ -6,14 +6,11 @@
 /*   By: mbuyukak <mbuyukak@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 14:14:16 by mbuyukak          #+#    #+#             */
-/*   Updated: 2026/11/22 16:22:54 by mbuyukak         ###   ########.fr       */
+/*   Updated: 2026/12/30 20:27:54 by mbuyukak         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <unistd.h>
-#include <stdio.h>
-
-void	ft_zip_data(char *str)
+void	ft_zip_data(char *zipped_str, char *str)
 {
 	int	i;
 	int	j;
@@ -22,12 +19,12 @@ void	ft_zip_data(char *str)
 	j = 0;
 	while (str[i])
 	{
-		if (i % 2 == 0)
+		if (str[i] != ' ')
 		{
-			str[j] = str[i];
+			zipped_str[j] = str[i];
 			j++;
-		}		
+		}
 		i++;
 	}
-	str[j] = '\0';	
+	zipped_str[j] = '\0';
 }
