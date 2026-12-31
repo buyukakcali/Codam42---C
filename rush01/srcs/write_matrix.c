@@ -1,28 +1,28 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        ::::::::            */
-/*   write_matrix.c                                     :+:    :+:            */
-/*                                                     +:+                    */
-/*   By: mbuyukak <mbuyukak@student.42.fr>            +#+                     */
-/*                                                   +#+                      */
-/*   Created: 2026/11/21 11:28:07 by mbuyukak      #+#    #+#                 */
-/*   Updated: 2026/11/21 15:01:06 by dvan-der      ########   odam.nl         */
+/*                                                        :::      ::::::::   */
+/*   write_matrix.c                                     :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: mbuyukak <mbuyukak@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/21 11:28:07 by mbuyukak          #+#    #+#             */
+/*   Updated: 2026/12/31 01:02:16 by mbuyukak         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <unistd.h>
 
-void	write_matrix(char mat[4][4])
+void	write_matrix(char **mat, int grid)
 {
 	int		x;
 	int		y;
 	char	cnm;
 
 	x = 0;
-	while (x < 4)
+	while (x < grid)
 	{
 		y = 0;
-		while (y < 4)
+		while (y < grid)
 		{
 			cnm = mat[x][y];
 			write (1, &cnm, 1);
