@@ -6,11 +6,11 @@
 /*   By: mbuyukak <mbuyukak@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 14:14:16 by mbuyukak          #+#    #+#             */
-/*   Updated: 2026/12/30 20:27:54 by mbuyukak         ###   ########.fr       */
+/*   Updated: 2026/12/31 00:58:45 by mbuyukak         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-void	ft_zip_data(char *zipped_str, char *str)
+void	ft_zip_data(char *zipped_str, const char *str)
 {
 	int	i;
 	int	j;
