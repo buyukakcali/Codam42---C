@@ -6,7 +6,7 @@
 /*   By: mbuyukak <mbuyukak@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 10:51:00 by mbuyukak          #+#    #+#             */
-/*   Updated: 2026/12/31 03:04:07 by mbuyukak         ###   ########.fr       */
+/*   Updated: 2027/01/02 03:53:03 by mbuyukak         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,6 @@ int	ft_check_parts(char **mem, int grid);
 int	ft_prepare_parts(const char *input_data, char **mem, int grid)
 {
 	int	i;
-	int	result;
 
 	i = 0;
 	while (input_data[i])
@@ -26,10 +25,7 @@ int	ft_prepare_parts(const char *input_data, char **mem, int grid)
 		mem[i / grid][i % grid] = input_data[i];
 		i++;
 	}
-	result = ft_check_parts(mem, grid);
-	if (!result)
-		printf("\nThis is %d X %d grid\n\n", grid, grid);
-	return (result);
+	return (ft_check_parts(mem, grid));
 }
 
 int	ft_check_parts(char **mem, int grid)

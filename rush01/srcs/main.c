@@ -6,7 +6,7 @@
 /*   By: mbuyukak <mbuyukak@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/21 11:14:55 by mbuyukak          #+#    #+#             */
-/*   Updated: 2026/12/31 03:22:11 by mbuyukak         ###   ########.fr       */
+/*   Updated: 2027/01/02 03:51:17 by mbuyukak         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ int		ft_strlen(const char *str);
 void	ft_zip_data(const char *str, char *zipped_str);
 int		ft_check_input(const char *sdk_input);
 int		ft_prepare_parts(const char *input_data, char **mem, int grid);
-void	ft_draw(char **parts, int grid);
+int		ft_draw(char **parts, int grid);
 
 int	main(int argc, char *argv[])
 {
@@ -64,15 +64,18 @@ int	main(int argc, char *argv[])
 				write(1, "Insufficient memory!\n", 21);
 				while (i > 0)
 				{
-					free(parts[i]);
 					i--;
+					free(parts[i]);
 				}
 				return (1);
 			}
 			i++;
 		}
 		if (ft_prepare_parts(zipped_input, parts, grid) == 0)
-			ft_draw(parts, grid); //Program continues to run from here
+			if (ft_draw(parts, grid))
+			{
+				write(1, "Error\n",6);
+			} //Program continues to run from here
 		if (zipped_input)
 			free(zipped_input);
 		if (parts)
